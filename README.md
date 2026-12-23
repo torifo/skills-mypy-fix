@@ -64,3 +64,9 @@ mypyやpyrightがエラーを報告したとき、または既存コードに型
 3. 最も狭い正しい型を適用する（`Literal["a", "b"]` > `str` > `Any`）
 4. dict形状には`TypedDict`、ブランド型には`NewType`を使う
 5. 理由のコメントなしに`# type: ignore`を追加しない
+
+---
+
+## License / ライセンス
+
+[MIT](LICENSE) © 2026 torifo
